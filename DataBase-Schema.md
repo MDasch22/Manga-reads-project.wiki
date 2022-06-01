@@ -1,5 +1,5 @@
 # Database Schema
-![manga reads ](https://user-images.githubusercontent.com/95194326/171516768-2f0f51c3-3ce0-4db8-a83c-93c25cd62fb8.png)
+![image](https://user-images.githubusercontent.com/95194326/171516952-43eec8fc-a481-4082-a9ea-de27d0acacc5.png)
 
 ## Users 
 
