@@ -17,12 +17,18 @@ List of user stories for each feature and their respective acceptance criteria
 
 Schema of the PostgresQL database
 
-## Bookshelves
+## bookshelves
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | userId      | int       | not null              |
 | name        | varchar   | not null              |
+
+## mangaBookshelves
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| bookshelfId | int       | not null, primary key |
+| mangaId     | int       | not null              |
 
 ## [API Documentation](https://github.com/MDasch22/Manga-reads-project/wiki/API-Documentation)
 
