@@ -53,3 +53,4 @@
 | rating     | numeric   | not null              |
 
 * ```userId``` references ```users``` table
+* ```mangaId``` references ```mangas``` table
