@@ -22,10 +22,11 @@
 ## MangaBookshelves
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| bookshelfId | int       | not null, primary key |
-| mangaId     | int       | not null              |
+| bookshelfId | int       | not null, foreign key |
+| mangaId     | int       | not null, foreign key |
 
-references Bookshelves and Mangas
+* ```bookshelfId``` References: ```bookshelves``` table
+* ```mangaId``` References: ```mangas``` table
 
 
 ## Mangas
