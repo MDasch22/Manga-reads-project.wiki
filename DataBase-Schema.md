@@ -24,6 +24,7 @@
 |-------------|-----------|-----------------------|
 | bookshelfId | int       | not null, primary key |
 | mangaId     | int       | not null              |
+
 references Bookshelves and Mangas
 
 
