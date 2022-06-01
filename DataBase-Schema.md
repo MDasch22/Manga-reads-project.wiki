@@ -19,6 +19,8 @@
 | userId      | int       | not null              |
 | name        | varchar   | not null              |
 
+* ```userId``` References: ```users``` table
+
 ## MangaBookshelves
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -40,6 +42,7 @@
 | genre       | varchar   | not null     |
 | releaseDate | timestamp |              |
 
+
 ## Reviews
 | colum name | data type | details               |
 |------------|-----------|-----------------------|
@@ -48,3 +51,5 @@
 | mangaId    | integer   | not null              |
 | createdAt  | integer   | not null              |
 | rating     | numeric   | not null              |
+
+* ```userId``` references ```users``` table
