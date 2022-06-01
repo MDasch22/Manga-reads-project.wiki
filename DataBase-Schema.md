@@ -50,7 +50,7 @@
 | id         | integer   | not null, primary key |
 | userId     | integer   | not null              |
 | mangaId    | integer   | not null              |
-| createdAt  | integer   | not null              |
+| createdAt  | timestamp | not null              |
 | rating     | numeric   | not null              |
 
 * ```userId``` references ```users``` table
