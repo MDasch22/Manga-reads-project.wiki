@@ -17,19 +17,6 @@ List of user stories for each feature and their respective acceptance criteria
 
 Schema of the PostgresQL database
 
-## bookshelves
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | int       | not null, primary key |
-| userId      | int       | not null              |
-| name        | varchar   | not null              |
-
-## mangaBookshelves
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| bookshelfId | int       | not null, primary key |
-| mangaId     | int       | not null              |
-
 ## [API Documentation](https://github.com/MDasch22/Manga-reads-project/wiki/API-Documentation)
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
