@@ -36,7 +36,7 @@
 | genre       | varchar   | not null     |
 | releaseDate | timestamp |              |
 
-##Reviews
+# Reviews
 | colum name | data type | details               |
 |------------|-----------|-----------------------|
 | id         | integer   | not null, primary key |
