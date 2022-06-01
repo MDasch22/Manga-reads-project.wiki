@@ -24,3 +24,14 @@
 |-------------|-----------|-----------------------|
 | bookshelfId | int       | not null, primary key |
 | mangaId     | int       | not null              |
+
+# mangas
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | integer   | not null, pk |
+| covering    | varchar   | not null     |
+| title       | varchar   | not null     |
+| author      | varchar   | not null     |
+| description | text      | not null     |
+| genre       | varchar   | not null     |
+| releaseDate | timestamp |              |
