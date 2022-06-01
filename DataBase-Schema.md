@@ -24,6 +24,8 @@
 |-------------|-----------|-----------------------|
 | bookshelfId | int       | not null, primary key |
 | mangaId     | int       | not null              |
+references Bookshelves and Mangas
+
 
 ## Mangas
 | column name | data type | details      |
