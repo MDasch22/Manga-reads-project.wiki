@@ -35,3 +35,12 @@
 | description | text      | not null     |
 | genre       | varchar   | not null     |
 | releaseDate | timestamp |              |
+
+##Reviews
+| colum name | data type | details               |
+|------------|-----------|-----------------------|
+| id         | integer   | not null, primary key |
+| userId     | integer   | not null              |
+| mangaId    | integer   | not null              |
+| createdAt  | integer   | not null              |
+| rating     | numeric   | not null              |
