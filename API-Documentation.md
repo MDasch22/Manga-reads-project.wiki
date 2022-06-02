@@ -5,8 +5,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user may delete their own review without causing a redirect or refresh
 
-* * DELETE/reviews/:id
+ * DELETE/reviews/:id
 
 * A logged in user may edit their own review without causing a redirect or refresh
 
-* * PUT/reviews/:id
+ * PUT/reviews/:id
