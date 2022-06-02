@@ -45,7 +45,7 @@ Routes from page:
 
 * ```GET /users/:id```
 
-# ```/users/:id/bookshelves```
+# ```/bookshelves```
 
 This page displays a users' bookshelves
 
@@ -57,7 +57,7 @@ Route from page:
 
 * ```GET users/:id/bookshelves/:id```
 
-# ```users/:id/reviews```
+# ```/reviews```
 
 This page displays all of a user's reviews
 
