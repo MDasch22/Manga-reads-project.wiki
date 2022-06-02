@@ -9,7 +9,7 @@ A navbar is displayed across all pages of the app, and contains the links to:
 * ```GET /users/logout```
 * ```GET /users/my-manga```
 
-# /users/login
+# ```/users/login```
 
 This page displays a log in form
 
@@ -21,7 +21,7 @@ Routes from page:
 
 * ```POST /users/login```
 
-# /users/signup
+# ```/users/signup```
 
 This page displays a sign up form
 
