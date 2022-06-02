@@ -10,7 +10,6 @@
 | lastName    | varchar   | not null              |
 | email       | varchar   | not null, unique      |
 | password    | varchar   | not null, unique      |
-| role        | enum      | not null              |
 | createdAt   | timestamp |                       |
 
 ## Bookshelves
