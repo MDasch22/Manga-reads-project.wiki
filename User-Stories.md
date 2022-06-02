@@ -28,7 +28,17 @@ Acceptance Criteria:
 * The user is prompted to log out of their account and be redirected to the home page.
 
 ### Bookshelves
-* As a user, I have access to all mangas I have listed that I have read, currently reading, and/or will read.
+* As a user, I am able to add mangas to my bookshelves so that I am able to categorize them based on the reading progress.
 
 Acceptance Criteria:
-* I am able to 
+* Whilst on a page referencing a manga, the user clicks a select dropdown to choose the category under which to store the manga.
+* The categories include: read, currently reading, and want to read.
+* Once the user submits the form, the book is added to their bookshelves.
+
+### Reviews
+* As a user, I want to be able to write reviews on a manga so that I can provide insight on the quality of the read
+
+Acceptance Criteria:
+* Whilst on a page referencing a manga, the user clicks on a button which displays a hidden form to create reviews.
+* The user then is able to fill out the form and click a submit button.
+* If the form requirements are met, the review will be posted onto the page.
