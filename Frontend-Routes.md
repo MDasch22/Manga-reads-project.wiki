@@ -45,9 +45,21 @@ Routes from page:
 
 * ```GET /users/:id```
 
-# ```/reviews```
+# ```/users/:id/bookshelves```
 
-This page displays all posts
+This page displays a users' bookshelves
+
+Route to page:
+
+* ```GET /users/:id/bookshelves```
+
+Route from page:
+
+* ```GET users/:id/bookshelves/:id```
+
+# ```users/:id/reviews```
+
+This page displays all of a user's reviews
 
 Route to page:
 
@@ -62,7 +74,7 @@ Routes from page:
 
 # ```/reviews/new```
 
-This page displays a form for creating a new post
+This page displays a form for creating a new review
 
 Route to page:
 
@@ -71,3 +83,5 @@ Route to page:
 Routes from page:
 
 * ```POST /reviews```
+
+
