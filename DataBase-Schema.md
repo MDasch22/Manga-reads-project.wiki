@@ -1,5 +1,5 @@
 # Database Schema
-![image](https://user-images.githubusercontent.com/95194326/171747179-1cb8ba92-13ac-4b9a-83f2-e9240ad049d5.png)
+![image](https://user-images.githubusercontent.com/95194326/172237528-403fc167-81d3-4331-998a-fbe2e3143b2c.png)
 
 
 ## Users 
@@ -52,6 +52,7 @@
 | mangaId    | integer   | not null              |
 | createdAt  | timestamp | not null              |
 | rating     | numeric   | not null              |
+| comment    | text      |                       |
 
 * ```userId``` references ```users``` table
 * ```mangaId``` references ```mangas``` table
