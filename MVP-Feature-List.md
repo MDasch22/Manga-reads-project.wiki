@@ -17,8 +17,8 @@ Mangareads, a Goodreads clone, is a website that allows users to search its exte
 * All users can look up Manga reviews.
 
 ## 4.MyMangas
-* Logged in users can save Mangas under "My Profile".
-* Logged in users can categorize Mangas in "My Profile" under three categories: Read, Currently Reading, Want to Read.
+* Logged in users can save Mangas under "Bookshelves".
+* Logged in users can categorize Mangas in "Bookshelves" under three categories: Read, Currently Reading, Want to Read.
 
 ## 5.Read Status
 * Logged in users can keep track of their Manga completion as they read with the "Read Status"
