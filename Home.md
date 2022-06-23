@@ -7,7 +7,6 @@ Mangareads, a [Goodreads](https://www.goodreads.com/) clone, is a site for reade
 
 ## [Feature List](https://github.com/MDasch22/Manga-reads-project/wiki/MVP-Feature-List)
 
-List of user stories for each feature and their respective acceptance criteria. 
 
 ## [User Stories and Acceptance Criteria](https://github.com/MDasch22/Manga-reads-project/wiki/User-Stories)
 
